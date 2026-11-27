@@ -1,7 +1,30 @@
-
 # Heavy binaries and model weights (>100MB)
 *.so
 *.so.*
 *.pt
 insta_highlights_creator_v2/thirdParty/insta360Sdk/lib/
 insta_highlights_creator_v2/processScratch/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & build
+__pycache__/
+*.py[cod]
+
+# Secrets, credentials & tokens (CRITICAL for public repos)
+client_secrets*.json
+client_secret*.json
+credentials*.json
+token*.json
+*.env
+*.env.*
+config.json
+
+# Local media exports
+*.mp4
+*.mov
+*.insv
+*.lrv

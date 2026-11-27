@@ -1,0 +1,23 @@
+{
+  "client_secrets_file": "client_secrets.json",
+  "token_file": "token.json",
+  "playlist_title": "dock-start pump foil",
+  "visibility": "public",
+  "schedule": "midnight",
+  "extract_location_from_clip": true,
+  "default_location_description": "Mississauga Promenade Yacht Club, Lake Ontario",
+  "title": "Pump Foil Progression: Promenade Dock Starts",
+  "description": "Session Date: [DATE]\nLocation: Mississauga Promenade Yacht Club / Lake Ontario\n\nContinuing the pump foil progression at Promenade! Dialing in dock starts, committing to forward launch momentum, and linking smoother, longer glides across the water.\n\nGear & Focus:\n• Spot: Promenade, Mississauga\n• Setup: Pump Foil\n• Focus: Dock start consistency, posture, sustained pumping cadence\n\n#pumpfoil #hydrofoil #dockstart #foiling #lakeontario #mississauga #progression #watersports",
+  "tags": [
+    "pump foil",
+    "pumpfoiling",
+    "dock start",
+    "hydrofoil",
+    "pump foil progression",
+    "Mississauga Promenade",
+    "Lake Ontario foiling",
+    "foil dock start",
+    "pump foil tips",
+    "hydrofoil pumping"
+  ]
+}

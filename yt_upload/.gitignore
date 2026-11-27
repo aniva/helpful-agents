@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# YouTube OAuth credentials & tokens (DO NOT COMMIT)
+client_secrets.json
+client_secret*.json
+token.json
+credentials.json
+config.json
+
+# Media files
+*.mp4
+*.mov
+*.mov.*
+*.mkv
