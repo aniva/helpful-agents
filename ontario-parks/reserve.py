@@ -1250,7 +1250,17 @@ def run_booking_flow(config, target_park_override=None, target_date_override=Non
         page.click("#arrival-date-field")
         time.sleep(2)
         date_label = f"{target_date.strftime('%B')} {target_date.day}, {target_date.year}"
-        page.click(f"[aria-label='{date_label}']")
+        date_cell = page.locator(f"[aria-label='{date_label}']")
+        next_month_btn = page.locator("button.next-button, button.mat-calendar-next-button").first
+        for _ in range(12):
+            if date_cell.count() > 0 and date_cell.first.is_visible():
+                break
+            if next_month_btn.count() > 0 and next_month_btn.is_visible() and next_month_btn.is_enabled():
+                next_month_btn.click()
+                time.sleep(0.5)
+            else:
+                break
+        date_cell.first.click()
         time.sleep(1)
         
         print("Submitting search...")
