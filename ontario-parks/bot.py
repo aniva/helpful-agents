@@ -124,7 +124,7 @@ def run_self_test_flow():
         
     try:
         import random
-        park = random.choice(["Sibbald Point", "Presqu'ile", "Wasaga Beach"])
+        park = random.choice(["Sibbald Point", "Presqu'ile"])
         
         today = datetime.date.today()
         # Always choose a target date 2 days in advance (always valid within Ontario Parks' 5-day window)

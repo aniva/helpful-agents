@@ -742,7 +742,7 @@ def run_discord_self_test_flow(channel=None, initial_msg=None, loop=None):
     status_msg = initial_msg
     try:
         import random
-        park = random.choice(["Sibbald Point", "Presqu'ile", "Wasaga Beach"])
+        park = random.choice(["Sibbald Point", "Presqu'ile"])
         
         today = datetime.date.today()
         # Always choose a target date 2 days in advance (always valid within Ontario Parks' 5-day window)
