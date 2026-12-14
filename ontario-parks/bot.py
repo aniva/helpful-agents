@@ -284,7 +284,16 @@ def selftest_loop():
                             pass
                 
                 today_str = now.strftime("%Y-%m-%d")
-                if last_date != today_str:
+                min_interval_days = 14 if now.month in (11, 12, 1, 2, 3) else 7
+                should_run = True
+                if last_date:
+                    try:
+                        days_since = (now.date() - datetime.date.fromisoformat(last_date)).days
+                        should_run = days_since >= min_interval_days
+                    except ValueError:
+                        should_run = last_date != today_str
+
+                if should_run:
                     # Persist run date immediately to avoid duplicate runs
                     with open(json_path, "w", encoding="utf-8") as f:
                         json.dump({"last_run_date": today_str}, f)

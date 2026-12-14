@@ -1053,7 +1053,16 @@ def discord_selftest_loop(main_loop):
                             pass
                             
                 today_str = now.strftime("%Y-%m-%d")
-                if last_date != today_str:
+                min_interval_days = 14 if now.month in (11, 12, 1, 2, 3) else 7
+                should_run = True
+                if last_date:
+                    try:
+                        days_since = (now.date() - datetime.date.fromisoformat(last_date)).days
+                        should_run = days_since >= min_interval_days
+                    except ValueError:
+                        should_run = last_date != today_str
+
+                if should_run:
                     print(f"Triggering scheduled Thursday self-test for Discord at {now.strftime('%Y-%m-%d %H:%M:%S')}...")
                     channel = None
                     if CHANNEL_ID:
