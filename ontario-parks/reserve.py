@@ -850,6 +850,15 @@ def run_checkout_wizard(page, config, request_approval_callback=None, is_headles
             time.sleep(3)
             page.wait_for_load_state("networkidle")
             continue
+
+        # 6.5. Add-ons (optional $2 donation prompt)
+        addons_btn = page.locator("button:has-text('Skip add ons'), button:has-text('Skip add-ons')")
+        if addons_btn.count() > 0 and addons_btn.first.is_visible():
+            print("Wizard: Skipping Add-ons step...")
+            addons_btn.first.click()
+            time.sleep(3)
+            page.wait_for_load_state("networkidle")
+            continue
             
         # 7. Final Confirmation (Screenshot 10)
         confirm_btn = page.locator("button:has-text('Confirm booking')")
